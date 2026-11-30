@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from "react";
+import { useEffect, useState } from "react";
 import Login from "./Login";
 
 function Navbar() {
@@ -15,7 +15,7 @@ function Navbar() {
       localStorage.setItem("theme", "light");
       document.body.classList.remove("dark");
     }
-  }, [theme]);
+  }, [theme, element]);
 
   const [sticky, setSticky] = useState(false);
   const [searchQuery, setSearchQuery] = useState("");

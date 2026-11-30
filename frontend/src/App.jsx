@@ -1,4 +1,3 @@
-import React from 'react';
 import { Routes, Route } from 'react-router-dom'; // Ensure correct imports
 import Home from './home/Home';
 import Courses from './courses/Courses';

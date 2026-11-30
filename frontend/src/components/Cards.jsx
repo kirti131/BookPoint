@@ -1,4 +1,3 @@
-import React from 'react';
 
 function Cards({item}) { // Component names should start with an uppercase letter
   return (

@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import { useState } from "react";
 
 function AuthModal() {
   const [isSignup, setIsSignup] = useState(true); // Track Signup/Login toggle
@@ -93,7 +93,7 @@ function AuthModal() {
                   Login
                 </button>
                 <p>
-                  Don't have an account?{" "}
+                  Don&apos;t have an account?{" "}
                   <span
                     onClick={() => setIsSignup(true)}
                     className="underline text-blue-500 cursor-pointer"

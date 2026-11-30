@@ -1,4 +1,3 @@
-import React from "react";
 import { useNavigate } from "react-router-dom"; // Import useNavigate
 
 function Contact() {
@@ -9,7 +8,7 @@ function Contact() {
       <div className="bg-white p-8 shadow-lg rounded-lg max-w-2xl w-full">
         <h2 className="text-3xl font-bold text-gray-900">Get in touch</h2>
         <p className="text-gray-600 mt-2">
-          Have a question or just want to say hi? We'd love to hear from you.
+          Have a question or just want to say hi? We&apos;d love to hear from you.
         </p>
 
         <form className="mt-6 space-y-4">
